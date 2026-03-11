@@ -1,0 +1,20 @@
+{
+  "name": "portfolio-pnl-tracker",
+  "version": "1.0.0",
+  "description": "Take-home assignment: Portfolio & PnL Tracker backend",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "test": "jest --runInBand"
+  },
+  "dependencies": {
+    "bignumber.js": "^9.1.2",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
